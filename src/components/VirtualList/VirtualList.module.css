@@ -1,0 +1,22 @@
+.viewport {
+  overflow-y: auto;
+  position: relative;
+  /* Keeps scroll work off the main layout path during fast scrolling. */
+  will-change: transform;
+}
+
+/* Full-height spacer — gives the scrollbar the true list size while only a
+   handful of rows actually exist in the DOM. */
+.canvas {
+  position: relative;
+  width: 100%;
+}
+
+/* The rendered window is offset as one block rather than per-row, so a scroll
+   moves a single transform instead of N of them. */
+.window {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
