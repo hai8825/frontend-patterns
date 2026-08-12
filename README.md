@@ -7,9 +7,9 @@ implemented from scratch and tested by behavior.
 [![CI](https://github.com/hai8825/frontend-patterns/actions/workflows/ci.yml/badge.svg)](https://github.com/hai8825/frontend-patterns/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-<!-- TODO: add screenshot -->
+**[Live demo →](https://frontend-patterns.vercel.app)** — all five utilities on one page.
 
-_Screenshot: `docs/screenshot.png`_
+![The demo page — useDebounce, useFetch, useLocalStorage, Tooltip, and VirtualList, each in its own section](docs/screenshot.png)
 
 ---
 
@@ -122,7 +122,6 @@ pnpm dev
 - Variable-height rows in `VirtualList` (measurement cache + binary search)
 - Collision-aware tooltip positioning, so `position` becomes a preference
   rather than an instruction
-- Publish the demo to Vercel and link it here
 
 ---
 
