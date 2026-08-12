@@ -12,9 +12,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Version comes from package.json's packageManager field — pinning it
+      # here too would let CI drift from the pnpm that wrote the lockfile.
       - uses: pnpm/action-setup@v4
-        with:
-          version: 9
 
       - uses: actions/setup-node@v4
         with:
